@@ -14,8 +14,9 @@ namespace moth.LinuxPls.Worlds.Editor {
         static Patch() {
             _harmony = new Harmony("moth.LinuxPls.Worlds");
 
+            // For some reason, this makes the UI flicker now, even when it used to work fine...
             // https://vrchat.canny.io/sdk-bug-reports/p/vrc-sdk-keeps-re-enabling-auto-graphics-for-linux-forcing-unity-to-open-in-openg
-            FixVulkan();
+            // FixVulkan();
             // applied regardless of platform, as otherwise sharing a project with windows machines is tedious
 
             // check if this is being ran on linux 
